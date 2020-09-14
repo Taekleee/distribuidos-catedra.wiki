@@ -63,3 +63,4 @@ En base a los resultados obtenidos se puede determinar que:
 * Respecto a las solicitudes promedio completadas por segundo se puede determinar que aumentan considerablemente ante el escalamiento vertical, sin embargo kubernetes agiliza aún más el proceso al escalar de manera horizontal. 
 * Finalmente se debe recalcar la importancia de la arquitectura de google cloud, ya que permite generar de manera rápida sistemas distribuidos. 
 * Otro punto relevante es la conexión a internet, ya que durante el proceso de pruebas este cayó en varias ocasiones. 
+* Si bien los sistemas distribuidos ayudan a mejorar el rendimiento de un sistema, su implementación se vuelve más compleja.
